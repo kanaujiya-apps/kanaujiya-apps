@@ -71,6 +71,8 @@
       "inLanguage": ["en", "hi"],
       "contentRating": "Teen",
       "isAccessibleForFree": true,
+      "installUrl": "https://play.google.com/store/apps/details?id=appskanaujiya.tuktuk.rush.city.taxi.drive",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=appskanaujiya.tuktuk.rush.city.taxi.drive",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
       "author": { "@id": "https://kanaujiya-apps.github.io/kanaujiya-apps/#org" },
       "publisher": { "@id": "https://kanaujiya-apps.github.io/kanaujiya-apps/#org" }
@@ -340,7 +342,7 @@
       <a class="hide-m" href="#mayanagri">Mayanagri</a>
       <a class="hide-m" href="#studio">Kanaujiya Apps</a>
       <a class="hide-m" href="#faq">FAQ</a>
-      <a class="btn small soon" href="#download">Get the game</a>
+      <a class="btn small" href="https://play.google.com/store/apps/details?id=appskanaujiya.tuktuk.rush.city.taxi.drive" rel="noopener">Get it on Google Play</a>
     </nav>
   </div>
 </header>
@@ -355,7 +357,7 @@
         <h1>Drive a tuk tuk. Earn big. <em>Rule the city.</em></h1>
         <p class="lead"><b>Tuk Tuk Rush: City Taxi Drive</b>, made by <b>Kanaujiya Apps</b>, puts you behind the wheel of a tiny three-wheeler in a huge, busy Indian city. Pick up passengers, beat the clock, chase combos and unlock new rides, all in a free game that you can play offline.</p>
         <div class="cta">
-          <a class="btn soon" href="#download">▶&nbsp; Coming soon to Google Play</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=appskanaujiya.tuktuk.rush.city.taxi.drive" rel="noopener">▶&nbsp; Get it on Google Play</a>
           <a class="btn ghost" href="#features">See what’s inside</a>
         </div>
         <div class="badges">
@@ -550,10 +552,9 @@
       <div class="final rv">
         <img src="img/icon-512.png" width="96" height="96" loading="lazy" alt="Tuk Tuk Rush app icon">
         <h2>Ready to rule the city?</h2>
-        <p class="sub">Tuk Tuk Rush is coming to Google Play for Android. Check back here soon for the download link.</p>
+        <p class="sub">Tuk Tuk Rush is free on Google Play for Android. Tap the button and start driving.</p>
         <div class="cta">
-          <!-- After the game is published, change href to: https://play.google.com/store/apps/details?id=com.tuktukhustle.game -->
-          <a class="btn soon" href="#download" id="play-link" aria-disabled="true">▶&nbsp; <span>Google Play<small>COMING SOON</small></span></a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=appskanaujiya.tuktuk.rush.city.taxi.drive" id="play-link" rel="noopener">▶&nbsp; <span>Google Play<small>GET IT NOW</small></span></a>
         </div>
         <p class="sub" style="font-size:.95rem">Made with ❤️ in India by <b>Kanaujiya Apps</b></p>
       </div>
@@ -600,8 +601,6 @@
       });
     }, { threshold: 0.12 });
     els.forEach(function (e) { io.observe(e); });
-    var pl = document.getElementById('play-link');
-    if (pl) { pl.addEventListener('click', function (e) { if (pl.getAttribute('aria-disabled') === 'true') { e.preventDefault(); } }); }
   })();
 </script>
 </body>
