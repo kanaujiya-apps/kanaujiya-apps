@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kanaujiya-apps.github.io/kanaujiya-apps/sitemap.xml
